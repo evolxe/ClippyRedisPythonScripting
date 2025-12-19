@@ -1,0 +1,36 @@
+# Redis CLI Project .gitignore
+
+# Credentials and sensitive data
+*.env
+.env.local
+secrets.json
+credentials.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# PowerShell
+*.ps1xml
+
+# Backup files
+*.bak
+*.backup
+

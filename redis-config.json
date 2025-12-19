@@ -1,0 +1,20 @@
+{
+  "connection": {
+    "host": "redis.msfleetlink.de",
+    "port": 6379,
+    "username": "YOUR_USERNAME",
+    "password": "YOUR_PASSWORD",
+    "database": 0,
+    "ssl": true,
+    "ssl_cert_reqs": "none"
+  },
+  "memory": {
+    "maxmemory": "30000mb",
+    "maxmemory_policy": "volatile-lru"
+  },
+  "indices": {
+    "vector_indices": [],
+    "search_indices": []
+  }
+}
+
